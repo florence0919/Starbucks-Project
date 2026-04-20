@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brown-600:#795548;
+    --color-brown-900:#3d251e;
+    --color-cream:#FOE7D5;
+    --color-beige:#F5EFEB;
+    --color-babypink:#FADCE9;
+    --color-moss:#3A5340;
+    
+}
+.p{
+     font-family: "Montserrat", sans-serif;
+}
