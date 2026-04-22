@@ -12,13 +12,7 @@ export const menuData=[{
     img:"src/assets/cnamon.jpg",
     cat:"hot"
 },
-{
-    title:"Expresso",
-    price:"8",
-    desc:"sugar sygar",
-    img:"frontend/src/assets/cf.png",
-    cat:"cold"
-},
+
 {
     title:"Americano",
     price:"8",
@@ -39,6 +33,13 @@ export const menuData=[{
     desc:"sugar sygar",
     img:"frontend/src/assets/BEan.jpg",
     cat:"hot"
+},
+{
+    title:"Expresso",
+    price:"8",
+    desc:"sugar sygar",
+    img:"frontend/src/assets/cf.png",
+    cat:"cold"
 }
 
 ]
